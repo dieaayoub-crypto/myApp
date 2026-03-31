@@ -1,62 +1,44 @@
-import * as Clipboard from 'expo-clipboard';
 import React from 'react';
-import { Alert, Pressable, Share, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { theme } from '@/constants/theme';
 import { AthkarItem } from '@/types/athkar';
-import { buildAthkarShareText } from '@/utils/athkar';
 
 import { SectionCard } from './section-card';
 
 interface AthkarCardProps {
   item: AthkarItem;
   isCompleted: boolean;
-  isFavorite: boolean;
   fontScale: number;
+  repetitionProgress: number;
   onToggleComplete: () => void;
-  onToggleFavorite: () => void;
+  onIncrementRepetition: () => void;
+  onResetRepetition: () => void;
 }
 
 export function AthkarCard({
   item,
   isCompleted,
-  isFavorite,
   fontScale,
+  repetitionProgress,
   onToggleComplete,
-  onToggleFavorite,
+  onIncrementRepetition,
+  onResetRepetition,
 }: AthkarCardProps) {
   const bodySize = theme.textSizes.body * fontScale;
-
-  const shareText = buildAthkarShareText(item);
-
-  async function handleCopy() {
-    try {
-      await Clipboard.setStringAsync(shareText);
-      Alert.alert('تم النسخ', 'تم نسخ الذكر إلى الحافظة.');
-    } catch {
-      Alert.alert('تعذر النسخ', 'حدث خطأ أثناء محاولة نسخ الذكر.');
-    }
-  }
-
-  async function handleShare() {
-    try {
-      await Share.share({
-        message: shareText,
-      });
-    } catch {
-      Alert.alert('تعذرت المشاركة', 'حدث خطأ أثناء محاولة مشاركة الذكر.');
-    }
-  }
+  const hasRepeatTarget = Boolean(item.repeat && item.repeat > 1);
+  const repeatTarget = item.repeat ?? 1;
+  const repeatProgress = Math.min(repetitionProgress, repeatTarget);
 
   return (
     <SectionCard style={styles.card}>
-      <View style={styles.header}>
-        <View style={styles.metaColumn}>
-          {item.repeat ? <Text style={styles.badge}>التكرار: {item.repeat}</Text> : null}
-          {item.note ? <Text style={styles.reference}>{item.note}</Text> : null}
+      {item.repeat ? (
+        <View style={styles.header}>
+          <Text style={styles.badge}>
+            {hasRepeatTarget ? `التكرار: ${repeatProgress}/${repeatTarget}` : `التكرار: ${item.repeat}`}
+          </Text>
         </View>
-        <Text style={styles.title}>{item.title}</Text>
-      </View>
+      ) : null}
 
       <Text
         style={[
@@ -69,19 +51,30 @@ export function AthkarCard({
         {item.text}
       </Text>
 
+      {item.note ? (
+        <View style={styles.noteBlock}>
+          <Text style={styles.noteLabel}>الفضل</Text>
+          <Text style={styles.reference}>{item.note}</Text>
+        </View>
+      ) : null}
+
       <View style={styles.actions}>
-        <ActionButton
-          label={isCompleted ? 'مكتمل' : 'إتمام'}
-          isActive={isCompleted}
-          onPress={onToggleComplete}
-        />
-        <ActionButton
-          label={isFavorite ? 'مفضل' : 'مفضلة'}
-          isActive={isFavorite}
-          onPress={onToggleFavorite}
-        />
-        <ActionButton label="نسخ" onPress={handleCopy} />
-        <ActionButton label="مشاركة" onPress={handleShare} />
+        {hasRepeatTarget ? (
+          <ActionButton
+            label={isCompleted ? 'مكتمل' : `إتمام التكرار ${repeatProgress}/${repeatTarget}`}
+            isActive={isCompleted}
+            onPress={isCompleted ? () => undefined : onIncrementRepetition}
+          />
+        ) : (
+          <ActionButton
+            label={isCompleted ? 'مكتمل' : 'إتمام'}
+            isActive={isCompleted}
+            onPress={onToggleComplete}
+          />
+        )}
+        {hasRepeatTarget && repeatProgress > 0 ? (
+          <ActionButton label="إعادة العد" onPress={onResetRepetition} />
+        ) : null}
       </View>
     </SectionCard>
   );
@@ -106,34 +99,22 @@ function ActionButton({ label, onPress, isActive = false }: ActionButtonProps) {
 const styles = StyleSheet.create({
   card: {
     gap: theme.spacing.lg,
+    backgroundColor: 'rgba(255,252,246,0.9)',
   },
   header: {
-    flexDirection: 'row-reverse',
-    justifyContent: 'space-between',
-    alignItems: 'flex-start',
-    gap: theme.spacing.sm,
-  },
-  metaColumn: {
-    alignItems: 'flex-start',
-    gap: theme.spacing.xs,
-  },
-  title: {
-    flex: 1,
-    fontFamily: theme.typography.medium,
-    fontSize: 20,
-    color: theme.colors.text,
-    textAlign: 'right',
-    writingDirection: 'rtl',
+    alignItems: 'flex-end',
   },
   badge: {
-    fontFamily: theme.typography.body,
+    fontFamily: theme.typography.medium,
     fontSize: 13,
     color: theme.colors.primary,
-    backgroundColor: theme.colors.primarySoft,
-    paddingHorizontal: theme.spacing.sm,
-    paddingVertical: theme.spacing.xs,
+    backgroundColor: theme.colors.highlight,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
     borderRadius: theme.radius.pill,
     overflow: 'hidden',
+    borderWidth: 1,
+    borderColor: theme.colors.border,
   },
   reference: {
     fontFamily: theme.typography.body,
@@ -143,11 +124,25 @@ const styles = StyleSheet.create({
     writingDirection: 'rtl',
     lineHeight: 22,
   },
+  noteBlock: {
+    gap: theme.spacing.xs,
+    paddingTop: theme.spacing.sm,
+    borderTopWidth: 1,
+    borderTopColor: theme.colors.border,
+  },
+  noteLabel: {
+    fontFamily: theme.typography.medium,
+    fontSize: 13,
+    color: theme.colors.secondary,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
   body: {
     fontFamily: theme.typography.body,
     color: theme.colors.text,
     textAlign: 'right',
     writingDirection: 'rtl',
+    letterSpacing: 0.1,
   },
   actions: {
     flexDirection: 'row-reverse',
@@ -160,7 +155,7 @@ const styles = StyleSheet.create({
     borderRadius: theme.radius.pill,
     borderWidth: 1,
     borderColor: theme.colors.border,
-    backgroundColor: theme.colors.background,
+    backgroundColor: 'rgba(255,255,255,0.68)',
   },
   actionButtonActive: {
     backgroundColor: theme.colors.primary,

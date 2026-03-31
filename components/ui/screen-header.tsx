@@ -4,6 +4,7 @@ import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { theme } from '@/constants/theme';
+import { DecorativeSky } from '@/components/ui/decorative-sky';
 
 interface ScreenHeaderProps {
   title: string;
@@ -31,6 +32,10 @@ export function ScreenHeader({
 
   return (
     <View style={styles.container}>
+      <DecorativeSky style={styles.sky} soft />
+      <View style={styles.badge}>
+        <Text style={styles.badgeText}>الأذكار</Text>
+      </View>
       <View style={styles.textContainer}>
         <Text style={styles.title}>{title}</Text>
         {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
@@ -50,14 +55,38 @@ const styles = StyleSheet.create({
     alignItems: 'flex-start',
     justifyContent: 'space-between',
     marginTop: theme.spacing.sm,
+    paddingTop: 34,
+    minHeight: 120,
+  },
+  sky: {
+    top: -2,
+  },
+  badge: {
+    position: 'absolute',
+    top: 8,
+    right: 0,
+    backgroundColor: 'rgba(20, 98, 87, 0.08)',
+    borderColor: 'rgba(20, 98, 87, 0.16)',
+    borderWidth: 1,
+    borderRadius: theme.radius.pill,
+    paddingHorizontal: 12,
+    paddingVertical: 7,
+  },
+  badgeText: {
+    fontFamily: theme.typography.medium,
+    fontSize: 12,
+    color: theme.colors.secondary,
+    textAlign: 'center',
+    writingDirection: 'rtl',
   },
   textContainer: {
     flex: 1,
-    gap: theme.spacing.xs,
+    gap: theme.spacing.sm,
+    paddingTop: 28,
   },
   title: {
     fontFamily: theme.typography.display,
-    fontSize: theme.textSizes.hero,
+    fontSize: 34,
     color: theme.colors.text,
     textAlign: 'right',
     writingDirection: 'rtl',
@@ -68,11 +97,12 @@ const styles = StyleSheet.create({
     color: theme.colors.textMuted,
     textAlign: 'right',
     writingDirection: 'rtl',
-    lineHeight: 26,
+    lineHeight: 28,
+    maxWidth: '92%',
   },
   backButton: {
-    width: 42,
-    height: 42,
+    width: 52,
+    height: 52,
     borderRadius: theme.radius.pill,
     backgroundColor: theme.colors.card,
     alignItems: 'center',
@@ -80,5 +110,7 @@ const styles = StyleSheet.create({
     marginLeft: theme.spacing.md,
     borderWidth: 1,
     borderColor: theme.colors.border,
+    marginTop: 28,
+    ...theme.shadow,
   },
 });

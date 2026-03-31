@@ -1,0 +1,9 @@
+Tanzil Quran Text (Uthmani, Version 1.1)
+Copyright (C) 2007-2026 Tanzil Project
+License: Creative Commons Attribution 3.0
+
+This Quran text is derived from Tanzil Project and is used in this application
+with source attribution as required by Tanzil terms of use.
+
+Source:
+https://tanzil.net

@@ -34,10 +34,10 @@ const styles = StyleSheet.create({
     ...theme.shadow,
   },
   iconWrap: {
-    width: 56,
-    height: 56,
+    width: 64,
+    height: 64,
     borderRadius: theme.radius.pill,
-    backgroundColor: theme.colors.primarySoft,
+    backgroundColor: theme.colors.highlight,
     alignItems: 'center',
     justifyContent: 'center',
   },

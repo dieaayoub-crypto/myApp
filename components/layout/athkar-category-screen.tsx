@@ -16,7 +16,7 @@ interface AthkarCategoryScreenProps {
 }
 
 export function AthkarCategoryScreen({ categorySlug }: AthkarCategoryScreenProps) {
-  const { state, toggleCompleted, toggleFavorite } = useAppStore();
+  const { state, toggleCompleted, incrementRepetition, resetRepetition } = useAppStore();
   const category = getCategoryBySlug(categorySlug);
   const items = getAthkarByCategory(categorySlug);
   const progress = getCategoryProgress(categorySlug, state.completedById);
@@ -61,9 +61,10 @@ export function AthkarCategoryScreen({ categorySlug }: AthkarCategoryScreenProps
           item={item}
           fontScale={state.fontScale}
           isCompleted={Boolean(state.completedById[item.id])}
-          isFavorite={Boolean(state.favoriteById[item.id])}
+          repetitionProgress={state.repetitionProgressById[item.id] ?? 0}
           onToggleComplete={() => toggleCompleted(item.id)}
-          onToggleFavorite={() => toggleFavorite(item.id)}
+          onIncrementRepetition={() => incrementRepetition(item.id, item.repeat ?? 1)}
+          onResetRepetition={() => resetRepetition(item.id)}
         />
       ))}
     </Screen>

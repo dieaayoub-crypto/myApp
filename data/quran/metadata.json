@@ -1,0 +1,1028 @@
+[
+  {
+    "id": 1,
+    "name": "الفاتحة",
+    "transliteration": "Al-Fatiha",
+    "ayahCount": 7,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "first-ayah-basmala"
+  },
+  {
+    "id": 2,
+    "name": "البقرة",
+    "transliteration": "Al-Baqara",
+    "ayahCount": 286,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 3,
+    "name": "آل عمران",
+    "transliteration": "Aal-Imran",
+    "ayahCount": 200,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 4,
+    "name": "النساء",
+    "transliteration": "An-Nisaa'",
+    "ayahCount": 176,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 5,
+    "name": "المائدة",
+    "transliteration": "Al-Ma'ida",
+    "ayahCount": 120,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 6,
+    "name": "الأنعام",
+    "transliteration": "Al-An'am",
+    "ayahCount": 165,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 7,
+    "name": "الأعراف",
+    "transliteration": "Al-A'raf",
+    "ayahCount": 206,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 8,
+    "name": "الأنفال",
+    "transliteration": "Al-Anfal",
+    "ayahCount": 75,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 9,
+    "name": "التوبة",
+    "transliteration": "Al-Tawba",
+    "ayahCount": 129,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": false,
+    "displayMode": "no-basmala"
+  },
+  {
+    "id": 10,
+    "name": "يونس",
+    "transliteration": "Yunus",
+    "ayahCount": 109,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 11,
+    "name": "هود",
+    "transliteration": "Hud",
+    "ayahCount": 123,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 12,
+    "name": "يوسف",
+    "transliteration": "Yusuf",
+    "ayahCount": 111,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 13,
+    "name": "الرعد",
+    "transliteration": "Ar-Ra'd",
+    "ayahCount": 43,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 14,
+    "name": "إبراهيم",
+    "transliteration": "Ibrahim",
+    "ayahCount": 52,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 15,
+    "name": "الحجر",
+    "transliteration": "Al-Hijr",
+    "ayahCount": 99,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 16,
+    "name": "النحل",
+    "transliteration": "An-Nahl",
+    "ayahCount": 128,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 17,
+    "name": "الإسراء",
+    "transliteration": "Al-Israa",
+    "ayahCount": 111,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 18,
+    "name": "الكهف",
+    "transliteration": "Al-Kahf",
+    "ayahCount": 110,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 19,
+    "name": "مريم",
+    "transliteration": "Maryam",
+    "ayahCount": 98,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 20,
+    "name": "طه",
+    "transliteration": "Ta-Ha",
+    "ayahCount": 135,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 21,
+    "name": "الأنبياء",
+    "transliteration": "Al-Anbiya",
+    "ayahCount": 112,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 22,
+    "name": "الحج",
+    "transliteration": "Al-Hajj",
+    "ayahCount": 78,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 23,
+    "name": "المؤمنون",
+    "transliteration": "Al-Muminun",
+    "ayahCount": 118,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 24,
+    "name": "النور",
+    "transliteration": "An-Nur",
+    "ayahCount": 64,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 25,
+    "name": "الفرقان",
+    "transliteration": "Al-Furqan",
+    "ayahCount": 77,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 26,
+    "name": "الشعراء",
+    "transliteration": "Ash-Shuara",
+    "ayahCount": 227,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 27,
+    "name": "النمل",
+    "transliteration": "An-Naml",
+    "ayahCount": 93,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 28,
+    "name": "القصص",
+    "transliteration": "Al-Qasas",
+    "ayahCount": 88,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 29,
+    "name": "العنكبوت",
+    "transliteration": "Al-Ankabut",
+    "ayahCount": 69,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 30,
+    "name": "الروم",
+    "transliteration": "Ar-Rum",
+    "ayahCount": 60,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 31,
+    "name": "لقمان",
+    "transliteration": "Luqman",
+    "ayahCount": 34,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 32,
+    "name": "السجدة",
+    "transliteration": "As-Sajdah",
+    "ayahCount": 30,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 33,
+    "name": "الأحزاب",
+    "transliteration": "Al-Ahzab",
+    "ayahCount": 73,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 34,
+    "name": "سبأ",
+    "transliteration": "Saba",
+    "ayahCount": 54,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 35,
+    "name": "فاطر",
+    "transliteration": "Fatir",
+    "ayahCount": 45,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 36,
+    "name": "يس",
+    "transliteration": "Yasin",
+    "ayahCount": 83,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 37,
+    "name": "الصافات",
+    "transliteration": "As-Saffat",
+    "ayahCount": 182,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 38,
+    "name": "ص",
+    "transliteration": "Sad",
+    "ayahCount": 88,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 39,
+    "name": "الزمر",
+    "transliteration": "Az-Zumar",
+    "ayahCount": 75,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 40,
+    "name": "غافر",
+    "transliteration": "Ghafir",
+    "ayahCount": 85,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 41,
+    "name": "فصلت",
+    "transliteration": "Fussilat",
+    "ayahCount": 54,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 42,
+    "name": "الشورى",
+    "transliteration": "Ash-Shura",
+    "ayahCount": 53,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 43,
+    "name": "الزخرف",
+    "transliteration": "Az-Zukhruf",
+    "ayahCount": 89,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 44,
+    "name": "الدخان",
+    "transliteration": "Ad-Dukhan",
+    "ayahCount": 59,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 45,
+    "name": "الجاثية",
+    "transliteration": "Al-Jathiya",
+    "ayahCount": 37,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 46,
+    "name": "الأحقاف",
+    "transliteration": "Al-Ahqaf",
+    "ayahCount": 35,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 47,
+    "name": "محمد",
+    "transliteration": "Muhammad",
+    "ayahCount": 38,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 48,
+    "name": "الفتح",
+    "transliteration": "Al-Fath",
+    "ayahCount": 29,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 49,
+    "name": "الحجرات",
+    "transliteration": "Al-Hujurat",
+    "ayahCount": 18,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 50,
+    "name": "ق",
+    "transliteration": "Qaf",
+    "ayahCount": 45,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 51,
+    "name": "الذاريات",
+    "transliteration": "Az-Zariyat",
+    "ayahCount": 60,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 52,
+    "name": "الطور",
+    "transliteration": "At-Tur",
+    "ayahCount": 49,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 53,
+    "name": "النجم",
+    "transliteration": "An-Najm",
+    "ayahCount": 62,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 54,
+    "name": "القمر",
+    "transliteration": "Al-Qamar",
+    "ayahCount": 55,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 55,
+    "name": "الرحمن",
+    "transliteration": "Ar-Rahman",
+    "ayahCount": 78,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 56,
+    "name": "الواقعة",
+    "transliteration": "Al-Waqia",
+    "ayahCount": 96,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 57,
+    "name": "الحديد",
+    "transliteration": "Al-Hadid",
+    "ayahCount": 29,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 58,
+    "name": "المجادلة",
+    "transliteration": "Al-Mujadilah",
+    "ayahCount": 22,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 59,
+    "name": "الحشر",
+    "transliteration": "Al-Hashr",
+    "ayahCount": 24,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 60,
+    "name": "الممتحنة",
+    "transliteration": "Al-Mumtahinah",
+    "ayahCount": 13,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 61,
+    "name": "الصف",
+    "transliteration": "As-Saff",
+    "ayahCount": 14,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 62,
+    "name": "الجمعة",
+    "transliteration": "Al-Jumu'ah",
+    "ayahCount": 11,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 63,
+    "name": "المنافقون",
+    "transliteration": "Al-Munafiqun",
+    "ayahCount": 11,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 64,
+    "name": "التغابن",
+    "transliteration": "At-Taghabun",
+    "ayahCount": 18,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 65,
+    "name": "الطلاق",
+    "transliteration": "At-Talaq",
+    "ayahCount": 12,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 66,
+    "name": "التحريم",
+    "transliteration": "At-Tahrim",
+    "ayahCount": 12,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 67,
+    "name": "الملك",
+    "transliteration": "Al-Mulk",
+    "ayahCount": 30,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 68,
+    "name": "القلم",
+    "transliteration": "Al-Qalam",
+    "ayahCount": 52,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 69,
+    "name": "الحاقة",
+    "transliteration": "Al-Haqqah",
+    "ayahCount": 52,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 70,
+    "name": "المعارج",
+    "transliteration": "Al-Ma'arij",
+    "ayahCount": 44,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 71,
+    "name": "نوح",
+    "transliteration": "Nuh",
+    "ayahCount": 28,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 72,
+    "name": "الجن",
+    "transliteration": "Al-Jinn",
+    "ayahCount": 28,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 73,
+    "name": "المزمل",
+    "transliteration": "Al-Muzzammil",
+    "ayahCount": 20,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 74,
+    "name": "المدثر",
+    "transliteration": "Al-Muddaththir",
+    "ayahCount": 56,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 75,
+    "name": "القيامة",
+    "transliteration": "Al-Qiyamah",
+    "ayahCount": 40,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 76,
+    "name": "الإنسان",
+    "transliteration": "Al-Insan",
+    "ayahCount": 31,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 77,
+    "name": "المرسلات",
+    "transliteration": "Al-Mursalat",
+    "ayahCount": 50,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 78,
+    "name": "النبأ",
+    "transliteration": "An-Naba",
+    "ayahCount": 40,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 79,
+    "name": "النازعات",
+    "transliteration": "An-Naziat",
+    "ayahCount": 46,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 80,
+    "name": "عبس",
+    "transliteration": "Abasa",
+    "ayahCount": 42,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 81,
+    "name": "التكوير",
+    "transliteration": "At-Takwir",
+    "ayahCount": 29,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 82,
+    "name": "الإنفطار",
+    "transliteration": "Al-Infitar",
+    "ayahCount": 19,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 83,
+    "name": "المطففين",
+    "transliteration": "Al-Mutaffifin",
+    "ayahCount": 36,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 84,
+    "name": "الإنشقاق",
+    "transliteration": "Al-Inshiqaq",
+    "ayahCount": 25,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 85,
+    "name": "البروج",
+    "transliteration": "Al-Buruj",
+    "ayahCount": 22,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 86,
+    "name": "الطارق",
+    "transliteration": "At-Tariq",
+    "ayahCount": 17,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 87,
+    "name": "الأعلى",
+    "transliteration": "Al-Ala",
+    "ayahCount": 19,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 88,
+    "name": "الغاشية",
+    "transliteration": "Al-Ghashiyah",
+    "ayahCount": 26,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 89,
+    "name": "الفجر",
+    "transliteration": "Al-Fajr",
+    "ayahCount": 30,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 90,
+    "name": "البلد",
+    "transliteration": "Al-Balad",
+    "ayahCount": 20,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 91,
+    "name": "الشمس",
+    "transliteration": "Ash-Shams",
+    "ayahCount": 15,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 92,
+    "name": "الليل",
+    "transliteration": "Al-Lail",
+    "ayahCount": 21,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 93,
+    "name": "الضحى",
+    "transliteration": "Ad-Duha",
+    "ayahCount": 11,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 94,
+    "name": "الشرح",
+    "transliteration": "Ash-Sharh",
+    "ayahCount": 8,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 95,
+    "name": "التين",
+    "transliteration": "At-Tin",
+    "ayahCount": 8,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": false,
+    "displayMode": "no-basmala"
+  },
+  {
+    "id": 96,
+    "name": "العلق",
+    "transliteration": "Al-Alaq",
+    "ayahCount": 19,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 97,
+    "name": "القدر",
+    "transliteration": "Al-Qadr",
+    "ayahCount": 5,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": false,
+    "displayMode": "no-basmala"
+  },
+  {
+    "id": 98,
+    "name": "البينة",
+    "transliteration": "Al-Bayinah",
+    "ayahCount": 8,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 99,
+    "name": "الزلزلة",
+    "transliteration": "Az-Zalzalah",
+    "ayahCount": 8,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 100,
+    "name": "العاديات",
+    "transliteration": "Al-Adiyat",
+    "ayahCount": 11,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 101,
+    "name": "القارعة",
+    "transliteration": "Al-Qariah",
+    "ayahCount": 11,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 102,
+    "name": "التكاثر",
+    "transliteration": "Al-Takathur",
+    "ayahCount": 8,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 103,
+    "name": "العصر",
+    "transliteration": "Al-Asr",
+    "ayahCount": 3,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 104,
+    "name": "الهمزة",
+    "transliteration": "Al-Humazah",
+    "ayahCount": 9,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 105,
+    "name": "الفيل",
+    "transliteration": "Al-Fil",
+    "ayahCount": 5,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 106,
+    "name": "قريش",
+    "transliteration": "Quraish",
+    "ayahCount": 4,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 107,
+    "name": "الماعون",
+    "transliteration": "Al-Ma'un",
+    "ayahCount": 7,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 108,
+    "name": "الكوثر",
+    "transliteration": "Al-Kauthar",
+    "ayahCount": 3,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 109,
+    "name": "الكافرون",
+    "transliteration": "Al-Kafirun",
+    "ayahCount": 6,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 110,
+    "name": "النصر",
+    "transliteration": "An-Nasr",
+    "ayahCount": 3,
+    "revelationType": "مدنية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 111,
+    "name": "المسد",
+    "transliteration": "Al-Masad",
+    "ayahCount": 5,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 112,
+    "name": "الإخلاص",
+    "transliteration": "Al-Ikhlas",
+    "ayahCount": 4,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 113,
+    "name": "الفلق",
+    "transliteration": "Al-Falaq",
+    "ayahCount": 5,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  },
+  {
+    "id": 114,
+    "name": "الناس",
+    "transliteration": "An-Nas",
+    "ayahCount": 6,
+    "revelationType": "مكية",
+    "hasEmbeddedBasmala": true,
+    "displayMode": "separate-basmala"
+  }
+]

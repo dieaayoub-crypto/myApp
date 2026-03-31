@@ -2,31 +2,33 @@ import { DefaultTheme } from '@react-navigation/native';
 import { Platform, TextStyle, ViewStyle } from 'react-native';
 
 const iosShadow: ViewStyle = {
-  shadowColor: '#18443C',
-  shadowOpacity: 0.08,
-  shadowRadius: 20,
+  shadowColor: '#0E1822',
+  shadowOpacity: 0.09,
+  shadowRadius: 26,
   shadowOffset: {
     width: 0,
-    height: 10,
+    height: 16,
   },
 };
 
 export const theme = {
   colors: {
-    background: '#F7F4EE',
-    card: '#FFFDFC',
-    cardMuted: '#F1EBE0',
-    primary: '#1F6B5C',
-    primarySoft: '#DCEEE6',
-    secondary: '#B48A5A',
-    text: '#1F2A28',
-    textMuted: '#6E7773',
-    border: '#E7DED0',
+    background: '#F4EFE6',
+    card: 'rgba(255, 252, 246, 0.94)',
+    cardMuted: '#EEE5D7',
+    primary: '#C48B31',
+    primarySoft: '#F1DFC0',
+    secondary: '#146257',
+    text: '#18212B',
+    textMuted: '#66727C',
+    border: '#E5D7C1',
     success: '#4E8A67',
-    warning: '#C38A48',
-    danger: '#B65C57',
-    searchBackground: '#F3EEE5',
-    tabBar: '#FFF9F1',
+    warning: '#C79245',
+    danger: '#B5655D',
+    searchBackground: '#F7F0E3',
+    tabBar: 'rgba(255, 250, 241, 0.96)',
+    highlight: '#F7E9CB',
+    darkSurface: '#20303A',
   },
   spacing: {
     xs: 6,
@@ -38,31 +40,22 @@ export const theme = {
   },
   radius: {
     sm: 14,
-    md: 22,
-    lg: 30,
+    md: 24,
+    lg: 32,
     pill: 999,
   },
   typography: {
-    display: Platform.select({
-      ios: 'Geeza Pro',
-      default: 'serif',
-    }),
-    body: Platform.select({
-      ios: 'Geeza Pro',
-      android: 'sans-serif',
-      default: 'serif',
-    }),
-    medium: Platform.select({
-      ios: 'Geeza Pro',
-      android: 'sans-serif-medium',
-      default: 'serif',
-    }),
+    display: 'Cairo-Bold',
+    body: 'Cairo-Regular',
+    medium: 'Cairo-Bold',
+    quran: 'KFGQPC-Uthmanic-HAFS-Regular',
+    quranAlt: 'AmiriQuran-Regular',
   },
   textSizes: {
     caption: 13,
     body: 17,
-    title: 26,
-    hero: 34,
+    title: 27,
+    hero: 36,
   },
   shadow: Platform.select({
     ios: iosShadow,

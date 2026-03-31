@@ -3,6 +3,7 @@ import { ScrollView, StyleProp, StyleSheet, View, ViewStyle } from 'react-native
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { theme } from '@/constants/theme';
+import { AmbientBackdrop } from '@/components/ui/ambient-backdrop';
 
 interface ScreenProps extends PropsWithChildren {
   scroll?: boolean;
@@ -13,6 +14,7 @@ export function Screen({ children, scroll = true, contentStyle }: ScreenProps) {
   if (scroll) {
     return (
       <SafeAreaView edges={['top', 'bottom']} style={styles.safeArea}>
+        <AmbientBackdrop />
         <ScrollView
           style={styles.scrollView}
           contentContainerStyle={[styles.content, contentStyle]}
@@ -27,6 +29,7 @@ export function Screen({ children, scroll = true, contentStyle }: ScreenProps) {
 
   return (
     <SafeAreaView edges={['top', 'bottom']} style={styles.safeArea}>
+      <AmbientBackdrop />
       <View style={[styles.content, contentStyle]}>{children}</View>
     </SafeAreaView>
   );
@@ -43,6 +46,7 @@ const styles = StyleSheet.create({
   },
   content: {
     paddingHorizontal: theme.spacing.lg,
+    paddingTop: theme.spacing.sm,
     paddingBottom: theme.spacing.xxl + 72,
     gap: theme.spacing.lg,
   },

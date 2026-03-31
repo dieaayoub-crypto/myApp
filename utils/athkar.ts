@@ -18,11 +18,6 @@ export const getAthkarByCategory = (categorySlug: string): AthkarItem[] =>
 export const getCategoryBySlug = (categorySlug: string) =>
   categories.find((category) => category.slug === categorySlug);
 
-export const buildAthkarShareText = (item: AthkarItem) =>
-  [item.title, item.text, item.note ? `ملاحظة: ${item.note}` : null]
-    .filter(Boolean)
-    .join('\n\n');
-
 export const getCategoryProgress = (
   categorySlug: string,
   completedById: Record<string, boolean>,
@@ -50,8 +45,8 @@ export const searchAthkar = (query: string) => {
   });
 };
 
-export const getFavoriteItems = (favoriteById: Record<string, boolean>) =>
-  athkarItems.filter((item) => favoriteById[item.id]);
+export const getCompletedItemsCount = (completedById: Record<string, boolean>) =>
+  athkarItems.filter((item) => completedById[item.id]).length;
 
 export const getTasbeehPhrase = (selectedId: string, customText: string): TasbeehPhrase => {
   if (selectedId === 'custom') {

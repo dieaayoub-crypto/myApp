@@ -1,0 +1,60 @@
+import { HadithCategory } from '@/types/hadith';
+
+export const hadithCategoryFallbacks: HadithCategory[] = [
+  {
+    id: '1',
+    title: 'القرآن الكريم وعلومه',
+    description: 'أحاديث وآثار في القرآن وتلاوته وآدابه وما يتصل بعلومه.',
+    accent: '#8F6A2A',
+    icon: 'book-outline',
+    itemCount: 197,
+  },
+  {
+    id: '2',
+    title: 'الحديث وعلومه',
+    description: 'أحاديث وقواعد تتعلق بالسنة وطرق روايتها والعناية بها.',
+    accent: '#906B43',
+    icon: 'document-text-outline',
+    itemCount: 16,
+  },
+  {
+    id: '3',
+    title: 'العقيدة',
+    description: 'أبواب الإيمان، التوحيد، وأصول الاعتقاد عند أهل السنة.',
+    accent: '#6E7D52',
+    icon: 'moon-outline',
+    itemCount: 725,
+  },
+  {
+    id: '4',
+    title: 'الفقه وأصوله',
+    description: 'أحاديث الأحكام والطهارة والصلاة والمعاملات والعبادات.',
+    accent: '#637B8A',
+    icon: 'time-outline',
+    itemCount: 1820,
+  },
+  {
+    id: '5',
+    title: 'الفضائل والآداب',
+    description: 'باب واسع في الأخلاق والذكر والآداب والفضائل اليومية.',
+    accent: '#B8873C',
+    icon: 'sparkles-outline',
+    itemCount: 1022,
+  },
+  {
+    id: '6',
+    title: 'الدعوة والحسبة',
+    description: 'نصوص في الدعوة إلى الله، النصيحة، والأمر بالمعروف.',
+    accent: '#8B7150',
+    icon: 'megaphone-outline',
+    itemCount: 140,
+  },
+  {
+    id: '7',
+    title: 'السيرة والتاريخ',
+    description: 'أحاديث في سيرة النبي صلى الله عليه وسلم وأحداث التاريخ.',
+    accent: '#7A5D47',
+    icon: 'trail-sign-outline',
+    itemCount: 353,
+  },
+];

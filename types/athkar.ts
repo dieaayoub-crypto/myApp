@@ -32,9 +32,20 @@ export interface AppDataShape {
 
 export interface PersistedAppState {
   completedById: Record<string, boolean>;
-  favoriteById: Record<string, boolean>;
+  repetitionProgressById: Record<string, number>;
   fontScale: number;
+  selectedAdhanId: string;
   tasbeehCount: number;
   selectedTasbeehId: string;
   customTasbeehText: string;
+  morningReminderEnabled: boolean;
+  morningReminderHour: number;
+  morningReminderMinute: number;
+  morningReminderNotificationId: string | null;
+  lastMorningPromptDate: string | null;
+  eveningReminderEnabled: boolean;
+  eveningReminderHour: number;
+  eveningReminderMinute: number;
+  eveningReminderNotificationId: string | null;
+  lastEveningPromptDate: string | null;
 }
